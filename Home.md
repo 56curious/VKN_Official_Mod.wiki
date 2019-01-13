@@ -1,8 +1,10 @@
 ![](https://media.discordapp.net/attachments/243066813456318475/364805528909774858/VKN_logo02ti.png)
+
 Welcome to the Viking Offical Mod wiki!
 
 Here you can find all of the information about frameworks and functions within the mod.
-
+* You can find frameworks [here](df.com)
+* You can find functions[here](df.com)
 
 ![](https://www.bohemia.net/assets/img/licenses/APL-ND.png)
 
