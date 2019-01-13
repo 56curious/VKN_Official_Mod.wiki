@@ -6,4 +6,4 @@ Here you can find all of the information about frameworks and functions within t
 
 ![](https://www.bohemia.net/assets/img/licenses/APL-ND.png)
 
-Arma APL-ND Licence
+Please do no redistribute or modify any of the files within this mod without permission from the mod author. (Curious)
