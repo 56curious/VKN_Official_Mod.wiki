@@ -5,4 +5,5 @@ Here you can find all of the information about frameworks and functions within t
 
 
 ![](https://www.bohemia.net/assets/img/licenses/APL-ND.png)
+
 Arma APL-ND Licence
