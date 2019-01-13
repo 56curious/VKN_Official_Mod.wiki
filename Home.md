@@ -1,4 +1,4 @@
-![](https://imgur.com/a/ldFTF7c)
+![](https://imgur.com/A5X4eIX)
 Welcome to the Viking Offical Mod wiki!
 
 Here you can find all of the information about frameworks and functions within the mod.
