@@ -3,8 +3,8 @@
 Welcome to the Viking Offical Mod wiki!
 
 Here you can find all of the information about frameworks and functions within the mod.
-* You can find frameworks [here](df.com)
-* You can find functions[here](df.com)
+* You can find frameworks [here](https://github.com/56curious/VKN_Offical_Mod/wiki/Frameworks)
+* You can find functions[here](https://github.com/56curious/VKN_Offical_Mod/wiki/Functions)
 
 ![](https://www.bohemia.net/assets/img/licenses/APL-ND.png)
 
