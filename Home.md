@@ -7,7 +7,7 @@ Here you can find all of the information about frameworks and functions within t
 2. You can find functions [here](https://github.com/56curious/VKN_Offical_Mod/wiki/Functions).
 
 # For the Normal User
-* You can get the most stable branch [here](somelink.com).
+* You can get the most stable branch [here](https://github.com/56curious/VKN_Offical_Mod).
 * If you'd like to make a suggestion, you can add it [here](https://docs.google.com/forms/d/e/1FAIpQLSd-bEg_PKewK-Nwkqor1rK5oDzrLW0harMTdHu2ZOCyMoI8TA/viewform).
 
 * Bugs are reported [here](https://docs.google.com/forms/d/e/1FAIpQLSdMhW209maAks1v3sFPYb4hVcJWRpBaTs9RoXHet5nlZPbiNA
