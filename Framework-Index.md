@@ -4,14 +4,14 @@ These frameworks are used to enhance the user experience and have come from sugg
 
 You can view each framework below.
 
-## Credits System
+### Credits System
 
-## EMP System
+### EMP System
 
-## Monsoon System
+### Monsoon System
 
-## Halt System
+### Halt System
 
-## ACE Ragdoll System
+### ACE Ragdoll System
 
-## Strategic Map System
+### Strategic Map System
