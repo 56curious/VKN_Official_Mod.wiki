@@ -51,6 +51,8 @@ The monsoon sytem was added for the same reason as the EMP system, ease of use. 
       6: BOOL - If set to true you will see a storm otherwise only vanilla thunder will be present... if ever
       7: NUMBER - Based on this number a delay will be generated between thunder cracks
 
+***
+
 ## Strategic Map System
 Alongside the core features added to this, there is also a function to add your own "missions". The syntax is as follows:
 
@@ -62,3 +64,8 @@ Alongside the core features added to this, there is also a function to add your 
       5: STRING - Path to overview image
       6: NUMBER - Size multiplier for overview image
       7: ARRAY - Parameters for on-click action. Can be accessed in code with _this # 9
+
+***
+
+## Sun Evaluation
+There is a function that can determine the sun's rise in hours for the current day of year on any island. No parameters are given, but it will return `Sun's Rise in Hours`, eg. 16.5. This is used in the Stratgic Map System.
