@@ -14,3 +14,51 @@ The camera creator can allow mission makers to setup a camera with given paramte
       8: DISTANCE - relative position to the attached object on y coordinate
       9: DISTANCE - relative position to the attached object on z coordinate
       10: BOOLEAN - If camera shot is last shot of scene. (True = Yes, False = No).
+
+***
+
+## EMP System
+The EMP system has been added for ease of use within operations. The nice thing about this function tree is that all of the intended features are present, avoiding the need for the mission to carry sounds, functions etc. which both makes it larger and adds more room for error/mistake. The default syntax is as follows:
+
+      0: ARRAY of object(s) - Object to assign EMP to
+      1: NUMBER (Optional) - Range of EMP
+      2: NUMBER (Optional) - Display visual effect of emp
+      3: BOOL (Optional) - Players vision will be affected for a half a minute or so
+      4: BOOL (Optional) - Damage unit with given number
+
+The second function takes into account Task Force Radio and will break communication with this as well. This syntax is as follows
+
+      0: ARRAY of object(s) - Entity(s) that will cause the radios to be jammed.
+      1: NUMBER (Optional) - Range of the jammer in Meters. Default is 1000.
+      2: NUMBER (Optional) - Strength of the jammer. Default is 50.
+      3: BOOL (Optional) - Enable Debug. Default is False.
+      4: BOOL (Optional) - Remove fuel. Default is true.
+      5: BOOL - Display visual effect of emp.
+      6: BOOL - Players vision will be affected for a half a minute or so
+      7: NUMBER - Damage unit with given number.
+
+***
+
+## Monsoon System
+The monsoon sytem was added for the same reason as the EMP system, ease of use. All features are present, incl. sounds and visual effects. The syntax is as follows:
+
+      0: NUMBER - From 0 to 360, the direction that the wind blows
+      1: NUMBER - Life time of the monsoon expressed in seconds
+      2: BOOL - If true, occasionally a random object will be thrown in the air
+      3: BOOL - Set to false if you dont want branches and stuff flying around
+      4: BOOL - If set to true fog around players will be generated out of particles
+      5: BOOL - If set to false no rain drops will be generated
+      6: BOOL - If set to true you will see a storm otherwise only vanilla thunder will be present... if ever
+      7: NUMBER - Based on this number a delay will be generated between thunder cracks
+
+## Strategic Map System
+Alongside the core features added to this, there is also a function to add your own "missions". The syntax is as follows:
+
+      0: POSITION - 2D or 3D position of mission
+      1: CODE BLOCK - Expression executed when user clicks on mission icon
+      2: STRING - Mission name
+      3: STRING - Short description
+      4: STRING - Name of mission's player
+      5: STRING - Path to overview image
+      6: NUMBER - Size multiplier for overview image
+      7: ARRAY - Parameters for on-click action. Can be accessed in code with _this # 9
