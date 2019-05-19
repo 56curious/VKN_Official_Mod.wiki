@@ -13,7 +13,7 @@ Here you can find all of the information about frameworks and functions within t
 * Bugs are reported [here](https://docs.google.com/forms/d/e/1FAIpQLSdMhW209maAks1v3sFPYb4hVcJWRpBaTs9RoXHet5nlZPbiNA/viewform) as well 😄.
 
 # For Mission-makers
-You can view the function libary [here](somelink.com).
+You can view the function libary [here](https://github.com/56curious/VKN_Offical_Mod/wiki/Functions).
 
 # Disclaimer
 Please do no redistribute or modify any of the files within this mod without permission from the mod author. (Curious)
