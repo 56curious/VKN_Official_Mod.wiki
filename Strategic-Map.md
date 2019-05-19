@@ -1,8 +1,3 @@
-# Frameworks
-There are various function families that together create some frameworks for use.
-These frameworks are used to enhance the user experience and have come from suggestions within the Viking community.
-Here is a little information on them and how they work, alongside some links to the useage.
-
 ## Strategic Map
 ![](https://imgur.com/fun7iOE.jpg)
 The strategic map is already a feature in the base game, however it had some limitations.
@@ -18,9 +13,3 @@ You can also predefine the ORBAT marker that will be placed on the players locat
 
 
 There is a function that allows you to set tasks, or "missions" as the framework calls them, which can do whatever you wish. Perhaps you want to have a breifing task on the map which moves the players there, this can be done and will allow them to click on it, much like how it works in the original framework by BIS. This function can be found at [this link](somelink.com).
-
-
-***
-
-
-## Halt Units
