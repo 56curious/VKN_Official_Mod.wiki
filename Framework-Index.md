@@ -4,6 +4,8 @@ These frameworks are used to enhance the user experience and have come from sugg
 
 You can view each framework below.
 
+### [Strategic Map System](https://github.com/56curious/VKN_Offical_Mod/wiki/Strategic-Map)
+
 ### Credits System
 
 ### EMP System
@@ -13,5 +15,3 @@ You can view each framework below.
 ### Halt System
 
 ### ACE Ragdoll System
-
-### Strategic Map System
