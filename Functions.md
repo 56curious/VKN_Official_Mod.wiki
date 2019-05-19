@@ -1,7 +1,7 @@
 There are various functions that are in the pack that can be used for mission makers. Below are some details and their useage. The Camera setup, EMP and Monsoon functions have been used with permission given by Alias (Original author). These have then been adapated further to fit our needs.
 
 ## Camera Creator
-The camera creator can allow mission makers to setup a camera with given information. The syntax is as follows:
+The camera creator can allow mission makers to setup a camera with given paramters. The effect can be stackable, meaning you can call the function multiple times to make a multiple scenes in a single intro script. The syntax is as follows:
 
       0: STRING - Name of object where camera is created.
       1: STRING - Name of the object where the camera will move to.
