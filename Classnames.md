@@ -2,9 +2,9 @@ Here is a list of every single class name in the Viking Mod **and** Viking Exten
 
 ## cfgVehicles
 
-10:59:18 "VKN_wooden_crate"
-10:59:18 "B_VKN_AS_365_PMC_01"
-10:59:18 "B_VKN_AS_365_PMC_02"
+	10:59:18 "VKN_wooden_crate"
+	10:59:18 "B_VKN_AS_365_PMC_01"
+	10:59:18 "B_VKN_AS_365_PMC_02"
 10:59:18 "B_VKN_AS_565_PMC_01"
 10:59:18 "B_VKN_AS_565_PMC_02"
 10:59:18 "B_VKN_tahoe_08_PMC_01"
