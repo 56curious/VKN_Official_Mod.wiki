@@ -69,3 +69,19 @@ Alongside the core features added to this, there is also a function to add your 
 
 ## Sun Evaluation
 There is a function that can determine the sun's rise in hours for the current day of year on any island. No parameters are given, but it will return `Sun's Rise in Hours`, eg. 16.5. This is used in the Stratgic Map System.
+
+***
+
+## Client Redirection System
+This system is very special. With the original function built by [KillZoneKid](http://killzonekid.com/farewell-my-arma-friends/), we adapted and fixed it up a little to work properly in the latest arma versions. The syntax is as follows:
+
+      0: STRING - IP of the server you wish to redirect to
+      1: STRING - Port of the server you wish to redirect to
+      2: STRING - Password of the server you wish to redirect to
+
+***
+
+## AI Halting System
+The halt framework can be applied to AI to allow them to first get registered as an interactable unit, then use weighting to decide if the AI should listen to the player of not. The syntax is as follows:
+
+      0: OBJECT - The object (or unit) that will be assigned the action
